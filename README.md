@@ -1,0 +1,1 @@
+The program brez2_o2.e is written in Free Pascal for Linux operating sistems. For further details see Long-lasting tension pores in cell membranes, induced by hypotonic solution by M. Tinev, Š. Zemljič, G. Gomišček, and B. Božič (Institute of Biophysics, Faculty of Medicine and Faculty of Health Sciences, University of Ljubljana, Ljubljana, Slovenia).
